@@ -3,7 +3,7 @@ const server = require("./app");
 require("dotenv").config();
 
 const mongodb_url = process.env.MONGOODB_URL;
-const port = process.env.PORT || 5000;
+const port = process.env.PORT;
 
 mongoose.connect(mongodb_url)
     .then(() => {
